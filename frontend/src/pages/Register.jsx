@@ -29,7 +29,7 @@ const Register = () => {
       const res = await axios.post('http://localhost:5000/api/auth/register', formData);
       console.log("Server Response:", res.data);
       
-      alert("✅ Registration Successful! Please Login.");
+      alert(" Registration Successful! Please Login.");
       navigate('/login');
     } catch (err) {
       console.error("Registration Error:", err);

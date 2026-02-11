@@ -5,11 +5,19 @@ const jwt = require('jsonwebtoken');
 // User Registration
 exports.register = async (req, res) => {
     try {
-        const { name, email, password } = req.body;
+        const { name, email, password, role } = req.body; 
         const hashedPassword = await bcrypt.hash(password, 10);
-        await User.create({ name, email, password: hashedPassword });
+        await User.create({ 
+            name, 
+            email, 
+            password: hashedPassword,
+            role: role 
+        });
         res.status(201).json({ message: "User Registered Successfully" });
-    } catch (err) { res.status(400).json({ error: "Email already exists" }); }
+    } catch (err) { 
+        console.error(err);
+        res.status(400).json({ error: "User already exists Plz Register New User.." }); 
+    }
 };
 
 // User Login

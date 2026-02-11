@@ -4,6 +4,7 @@
   "description": "Backend for Car & Bike Rental System",
   "main": "server.js",
   "scripts": {
+    "dev": "nodemon server.js",
     "start": "node server.js"
   },
   "dependencies": {

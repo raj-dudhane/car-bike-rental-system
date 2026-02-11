@@ -15,7 +15,7 @@ const Navbar = ({ user, setUser }) => {
     <nav className="navbar navbar-expand-lg navbar-dark bg-primary px-4 shadow-sm">
       <div className="container-fluid">
         {/* LOGO */}
-        <Link className="navbar-brand fw-bold fs-3" to="/">🚀 RentalPro</Link>
+        <Link className="navbar-brand fw-bold fs-3" to="/"> RentalPro</Link>
 
         <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
           <span className="navbar-toggler-icon"></span>
@@ -49,7 +49,7 @@ const Navbar = ({ user, setUser }) => {
 
                 {/* 2. Dashboard Link */}
                 <Link className="btn btn-sm btn-outline-light border-0" to="/dashboard">
-                    📊 Dashboard
+                     Dashboard
                 </Link>
 
                 {/* 3. Admin Button (Only if admin) */}

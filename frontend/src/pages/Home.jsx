@@ -86,7 +86,7 @@ const Home = () => {
     <div className="container mt-4">
       
       <div className="text-center mb-5">
-        <h1 className="fw-bold text-primary">Find Your Perfect Ride 🚗</h1>
+        <h1 className="fw-bold text-primary">Find Your Perfect Ride </h1>
         <p className="text-muted">Choose from our wide range of cars and bikes</p>
       </div>
 

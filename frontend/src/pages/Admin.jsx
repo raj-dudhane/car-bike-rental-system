@@ -52,7 +52,7 @@ const Admin = () => {
     window.scrollTo(0,0);
   };
 
-  // 👇 NEW: Cancel Button Function
+  
   const handleCancel = () => {
     setEditingId(null);
     setForm({ name: '', type: 'car', price: '', image: '' });
@@ -102,10 +102,10 @@ const Admin = () => {
                 {editingId ? "Update Vehicle" : "Add Vehicle"}
             </button>
             
-            {/* 👇 CANCEL BUTTON (Only shows when editing) */}
+            {/*  CANCEL BUTTON (Only shows when editing) */}
             {editingId && (
                 <button className="btn btn-secondary w-50" onClick={handleCancel}>
-                    ❌ Cancel
+                     Cancel
                 </button>
             )}
         </div>
